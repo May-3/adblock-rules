@@ -50,13 +50,13 @@
 1. 在 Surge / Loon / Stash / 小火箭中通过 URL 安装模块：
 
    ```
-   https://raw.githubusercontent.com/May-3/adblock-rules/main/merged-skip-ads.module
+   https://raw.githubusercontent.com/May-3/adblock-rules/main/blockAds.module
    ```
 
    国内加速（jsDelivr）：
 
    ```
-   https://cdn.jsdelivr.net/gh/May-3/adblock-rules@main/merged-skip-ads.module
+   https://cdn.jsdelivr.net/gh/May-3/adblock-rules@main/blockAds.module
    ```
 
 2. 开启 HTTPS 解密（MITM）并信任证书 —— B 站开屏与路径级改写依赖它。
